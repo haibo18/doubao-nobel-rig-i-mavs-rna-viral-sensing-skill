@@ -1,0 +1,6 @@
+name = "doubao-nobel-rig-i-mavs-rna-viral-sensing-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
